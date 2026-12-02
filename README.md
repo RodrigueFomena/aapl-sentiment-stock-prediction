@@ -104,7 +104,7 @@ The notebook comments are written in German, as the thesis was submitted in Germ
 ## How to run
 
 ```bash
-git clone https://github.com/<your-username>/aapl-sentiment-stock-prediction.git
+git clone https://github.com/<RodrigueFomena>/aapl-sentiment-stock-prediction.git
 cd aapl-sentiment-stock-prediction
 pip install -r requirements.txt
 jupyter notebook notebooks/masterarbeit_sentiment_aapl.ipynb
