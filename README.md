@@ -1,6 +1,6 @@
 # News & Social-Media Sentiment for Stock Prediction · Apple (AAPL)
 
-Master's thesis project · M.Sc. Data Science · IU International University of Applied Sciences (2026)
+Master's thesis project · M.Sc. Data Science · IU International University of Applied Sciences (November 2026)
 
 > *Original title (German):* Analyse des Einflusses von News- und Social-Media-Sentiment auf Finanzmarktbewegungen mithilfe von Machine Learning: Eine empirische Untersuchung am Beispiel der Apple-Aktie (AAPL)
 
