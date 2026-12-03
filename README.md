@@ -119,4 +119,4 @@ Python · pandas · NumPy · scikit-learn · XGBoost · statsmodels (VIF) · yfi
 ## Author
 
 **Rodrigue Ndountio Fomena** · M.Sc. Data Science · M.Sc. Geosciences
-[LinkedIn](https://www.linkedin.com/in/rodrigue-ndountio-fomena-26895428/)
+[LinkedIn](https://www.linkedin.com/in/rodrigue-ndountio-fomena/)
